@@ -38,7 +38,7 @@ class Client {
 	 *
 	 * @param string $endoint
 	 */
-	public function __construct(string $endpoint, string $ssl_hostname = null, string $ssl_certificate = null, bool $ssl_verify = true) {
+	public function __construct(string $endpoint, ?string $ssl_hostname = null, ?string $ssl_certificate = null, bool $ssl_verify = true) {
 		$scheme = parse_url($endpoint, PHP_URL_SCHEME);
 		$host = parse_url($endpoint, PHP_URL_HOST);
 		$port = parse_url($endpoint, PHP_URL_PORT);

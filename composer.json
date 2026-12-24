@@ -10,7 +10,7 @@
         }
     ],
     "require": {
-		"guzzlehttp/guzzle": "~7",
+		"guzzlehttp/guzzle": "~7 || ^8.0",
 		"tigron/skeleton-object": ">=0.1.22",
 		"tigron/skeleton-database": ">=0.1.6",
 		"tigron/skeleton-migrate": ">=0.1.9"
